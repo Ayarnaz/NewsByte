@@ -6,7 +6,9 @@ import 'dart:io';
 
 class HttpService {
   static const String _baseUrl = 'https://newsapi.org/v2';
-  static const String _apiKey = '31927856f41340c38a6b0a6db4761b67';
+  // The NewsAPI key is supplied at build time and never committed.
+  // Run with: flutter run --dart-define-from-file=config/keys.json
+  static const String _apiKey = String.fromEnvironment('NEWS_API_KEY');
 
   // Check if there is an active internet connection by attempting to resolve Google's domain
   Future<bool> checkInternetConnection() async {

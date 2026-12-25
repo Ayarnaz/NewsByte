@@ -47,6 +47,14 @@ NewsByte is a user-friendly application designed for staying updated with the la
 - **Navigation State Management:** provider package (v6.1.2) for efficient state handling
 - **Launching URLs:** url_launcher package (v6.3.1) for external browsers and webview_flutter package (v4.10.0) for embedded browser
 
+## Running the app
+
+NewsByte needs a free API key from https://newsapi.org/.
+
+1. Copy `config/keys.example.json` to `config/keys.json` and put your key in it. `config/keys.json` is ignored by git.
+2. Run `flutter run --dart-define-from-file=config/keys.json`.
+   In Android Studio, add `--dart-define-from-file=config/keys.json` to the run configuration's *Additional run args*.
+
 ### Testing Environment
 
 - Tested on Android devices with API level 33 (Android 13).

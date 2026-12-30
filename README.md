@@ -1,6 +1,6 @@
 # NewsByte
 
-NewsByte App for MobileAppDev CW 1 Part B
+NewsByte App for MobileAppDev
 
 NewsByte is a user-friendly application designed for staying updated with the latest news across various categories. It includes functionalities like article bookmarking, reading history tracking, sharing, sorting, filtering, and an integrated web view for reading full articles.
 
